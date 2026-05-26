@@ -1,0 +1,6 @@
+interface:
+  display_name: "Codex History"
+  short_description: "Recover Codex Desktop local chat history after API or provider changes."
+  default_prompt: "Use $codex-history to check and recover my Codex Desktop local conversation history."
+policy:
+  allow_implicit_invocation: true
